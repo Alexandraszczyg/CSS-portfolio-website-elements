@@ -1,11 +1,10 @@
 body{
     background-color:#091540;
     font-family: "Open Sans", sans-serif;
+    color: whitesmoke;
     
 }
-h1,ul{
-    color: whitesmoke;
-}
+
 .menu{
     list-style: none;
 }
@@ -15,12 +14,13 @@ iframe{
     width:420px;
 }
 .card{
-     width:450px;
-    height: 525px;
+    width:450px;
+    height: 550px;
     border: 2px solid black;
     border-radius: 10%;
     padding: 10%;
     margin:5%;
     margin-left: 0;
     background-color:#7692FF;
+ 
 }
